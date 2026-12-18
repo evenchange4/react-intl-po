@@ -91,7 +91,7 @@
   "dependencies": {
     "chalk": "^2.3.2",
     "commander": "^2.15.1",
-    "glob": "^7.1.2",
+    "glob": "^14.0.0",
     "mkdirp": "^0.5.1",
     "po2json": "^0.4.5",
     "ramda": "^0.25.0"
